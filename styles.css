@@ -1,0 +1,260 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f4f8;
+    color: #333333;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(135deg, #164e80, #1e3a5f, #0d2b46);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+header p {
+    font-size: 19px;
+    color: #e2edf8;
+    text-align: center;
+}
+
+/* Menú de navegación */
+
+nav {
+    background-color: #15283f;
+    padding: 15px 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 14px;
+    font-size: 16px;
+    border-radius: 6px;
+    transition: background-color 0.3s;
+}
+
+nav a:hover {
+    color: white;
+    background-color: #2c527a;
+}
+
+main {
+    width: 90%;
+    max-width: 1200px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+section h2 {
+    color: #1e3a5f;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #dbe5f0;
+    padding-bottom: 10px;
+}
+
+section h3 {
+    color: #2c527a;
+    margin-bottom: 10px;
+}
+
+section p {
+    margin-bottom: 15px;
+}
+
+.tematica,
+.tipo-comunicacion,
+.funcion-lenguaje,
+.concepto-no-verbal,
+.analisis-escena,
+.reflexion-reto,
+.integrante,
+.reflexion-individual {
+    background-color: #f5f8fc;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    border-left: 5px solid #3b6ea5;
+}
+
+.tematica,
+.tipo-comunicacion,
+.funcion-lenguaje,
+.concepto-no-verbal {
+    transition: transform 0.3s;
+}
+
+.tematica:hover,
+.tipo-comunicacion:hover,
+.funcion-lenguaje:hover,
+.concepto-no-verbal:hover {
+    transform: translateY(-3px);
+}
+
+.tematica {
+    border-left: 5px solid #3b6ea5;
+}
+
+.tematica h3 {
+    color: #1e3a5f;
+}
+
+.tematica p {
+    color: #555555;
+}
+
+.tematica a {
+    display: inline-block;
+    background-color: #1e3a5f;
+    color: white;
+    text-decoration: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    margin-top: 10px;
+    transition: background-color 0.3s, transform 0.3s;
+}
+
+.tematica a:hover {
+    background-color: #3b6ea5;
+    transform: scale(1.03);
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+section h2 {
+    font-size: 26px;
+}
+
+section h3 {
+    font-size: 20px;
+}
+
+p {
+    text-align: justify;
+}
+
+@media (max-width: 768px) {
+
+    main {
+        width: 95%;
+    }
+
+    header h1 {
+        font-size: 28px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+}
+
+
+/* Imagen principal */
+
+#Inicio img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+#comunicacion-asertiva img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+#funciones-lenguaje img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+#comunicacion-no-verbal img {
+    width: 100%;
+    max-width: 800px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+}
+
+/* Evidencias */
+
+.evidencia {
+    background-color: #f5f8fc;
+    padding: 25px;
+    margin: 25px 0;
+    border-radius: 10px;
+    border-left: 5px solid #3b6ea5;
+}
+
+.evidencia h3 {
+    color: #1e3a5f;
+    margin-bottom: 12px;
+}
+
+.evidencia p {
+    color: #555555;
+    line-height: 1.7;
+}
+
+/* Imágenes de evidencias */
+.evidencia img {
+    width: 100%;
+    max-width: 900px;
+    height: auto;
+    display: block;
+    margin: 20px auto;
+    border-radius: 5px;
+    border: 1px solid #ddd;
+}
+
+
+/* Texto de Inicio */
+
+#Inicio p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #444444;
+}
