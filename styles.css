@@ -4,50 +4,55 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: #f1f4f8;
     color: #333333;
-    line-height: 1.6;
+    line-height: 1.7;
 }
 
 header {
     background: linear-gradient(135deg, #164e80, #1e3a5f, #0d2b46);
     color: white;
     text-align: center;
-    padding: 50px 20px;
+    padding: 48px 20px;
 }
 
 header h1 {
     font-size: 42px;
-    margin-bottom: 12px;
+    margin-bottom: 10px;
     font-weight: bold;
     letter-spacing: 1px;
 }
 
 header p {
-    font-size: 19px;
+    font-size: 17px;
     color: #e2edf8;
     text-align: center;
 }
 
-/* Menú de navegación */
-
 nav {
     background-color: #15283f;
-    padding: 15px 20px;
+    padding: 14px 20px;
     display: flex;
     justify-content: center;
     align-items: center;
     flex-wrap: wrap;
-    gap: 8px;
+    gap: 8px 14px;
+    position: sticky;
+    top: 0;
+    z-index: 10;
 }
 
 nav a {
     color: white;
     text-decoration: none;
-    padding: 10px 14px;
-    font-size: 16px;
+    padding: 9px 12px;
+    font-size: 15px;
     border-radius: 6px;
     transition: background-color 0.3s;
 }
@@ -58,203 +63,282 @@ nav a:hover {
 }
 
 main {
-    width: 90%;
+    width: 92%;
     max-width: 1200px;
-    margin: 30px auto;
+    margin: 38px auto;
 }
 
 section {
     background-color: white;
-    padding: 25px;
-    margin-bottom: 25px;
-    border-radius: 10px;
+    padding: 30px;
+    margin-bottom: 34px;
+    border-radius: 12px;
+    box-shadow: 0 3px 14px rgba(25, 50, 80, 0.06);
+    scroll-margin-top: 90px;
 }
 
 section h2 {
     color: #1e3a5f;
-    margin-bottom: 15px;
+    font-size: 27px;
+    margin-bottom: 20px;
     border-bottom: 2px solid #dbe5f0;
-    padding-bottom: 10px;
+    padding-bottom: 12px;
 }
 
 section h3 {
     color: #2c527a;
+    font-size: 20px;
     margin-bottom: 10px;
 }
 
+section h4 {
+    color: #1e3a5f;
+    margin: 16px 0 8px;
+}
+
 section p {
-    margin-bottom: 15px;
+    margin-bottom: 14px;
+    text-align: justify;
+}
+
+section ul {
+    margin: 10px 0 18px 24px;
+}
+
+section li {
+    margin-bottom: 7px;
 }
 
 .tematica,
-.tipo-comunicacion,
-.funcion-lenguaje,
+.tarjeta,
 .concepto-no-verbal,
-.analisis-escena,
-.reflexion-reto,
+.reto-integrante,
 .integrante,
-.reflexion-individual {
+.evidencia {
     background-color: #f5f8fc;
-    padding: 20px;
-    margin: 20px 0;
-    border-radius: 8px;
+    padding: 22px;
+    margin: 22px 0;
+    border-radius: 9px;
     border-left: 5px solid #3b6ea5;
-}
-
-.tematica,
-.tipo-comunicacion,
-.funcion-lenguaje,
-.concepto-no-verbal {
-    transition: transform 0.3s;
 }
 
 .tematica:hover,
-.tipo-comunicacion:hover,
-.funcion-lenguaje:hover,
+.tarjeta:hover,
 .concepto-no-verbal:hover {
-    transform: translateY(-3px);
+    transform: translateY(-2px);
+    transition: transform 0.25s ease;
 }
 
-.tematica {
-    border-left: 5px solid #3b6ea5;
+.nota {
+    font-size: 14px;
+    color: #666;
 }
 
-.tematica h3 {
-    color: #1e3a5f;
+.inicio-seccion {
+    display: flex;
+    align-items: center;
+    gap: 35px;
 }
 
-.tematica p {
-    color: #555555;
+.inicio-texto {
+    flex: 1.2;
 }
 
-.tematica a {
+.inicio-seccion img {
+    width: 38%;
+    max-width: 440px;
+    height: auto;
+    object-fit: cover;
+    border-radius: 12px;
+}
+
+.contenido-con-imagen {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    margin: 20px 0 28px;
+}
+
+.imagen-contenido {
+    display: block;
+    width: 38%;
+    max-width: 400px;
+    max-height: 290px;
+    object-fit: contain;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.texto-imagen {
+    flex: 1;
+}
+
+.texto-imagen p:last-child {
+    margin-bottom: 0;
+}
+
+.contenido-texto {
+    margin-top: 20px;
+}
+
+.tarjetas-grid,
+.conceptos-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    margin-top: 25px;
+}
+
+.tarjeta,
+.concepto-no-verbal {
+    margin: 0;
+    height: 100%;
+}
+
+.tarjeta h3,
+.concepto-no-verbal h3 {
+    margin-bottom: 10px;
+}
+
+.tarjeta p:last-child,
+.concepto-no-verbal p:last-child {
+    margin-bottom: 0;
+}
+
+.enlace-pelicula {
     display: inline-block;
     background-color: #1e3a5f;
     color: white;
     text-decoration: none;
-    padding: 8px 15px;
-    border-radius: 5px;
-    margin-top: 10px;
-    transition: background-color 0.3s, transform 0.3s;
+    padding: 12px 22px;
+    border-radius: 7px;
+    margin: 8px 0 12px;
+    transition: background-color 0.3s;
 }
 
-.tematica a:hover {
+.enlace-pelicula:hover {
     background-color: #3b6ea5;
-    transform: scale(1.03);
 }
 
-section {
-    scroll-margin-top: 20px;
+.reto-integrante h3 {
+    margin-bottom: 10px;
 }
-
-section h2 {
-    font-size: 26px;
-}
-
-section h3 {
-    font-size: 20px;
-}
-
-p {
-    text-align: justify;
-}
-
-@media (max-width: 768px) {
-
-    main {
-        width: 95%;
-    }
-
-    header h1 {
-        font-size: 28px;
-    }
-
-    nav a {
-        display: inline-block;
-        margin: 8px;
-    }
-
-    section {
-        padding: 18px;
-    }
-
-}
-
-
-/* Imagen principal */
-
-#Inicio img {
-    width: 100%;
-    max-width: 800px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 12px;
-}
-
-#comunicacion-asertiva img {
-    width: 100%;
-    max-width: 800px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 12px;
-}
-
-#funciones-lenguaje img {
-    width: 100%;
-    max-width: 800px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 12px;
-}
-
-#comunicacion-no-verbal img {
-    width: 100%;
-    max-width: 800px;
-    height: auto;
-    display: block;
-    margin: 20px auto;
-    border-radius: 12px;
-}
-
-/* Evidencias */
 
 .evidencia {
-    background-color: #f5f8fc;
     padding: 25px;
-    margin: 25px 0;
-    border-radius: 10px;
-    border-left: 5px solid #3b6ea5;
+    margin: 28px 0;
 }
 
 .evidencia h3 {
-    color: #1e3a5f;
-    margin-bottom: 12px;
+    margin-bottom: 15px;
 }
 
-.evidencia p {
-    color: #555555;
-    line-height: 1.7;
+.actividad-evidencia {
+    padding: 18px 0;
+    border-top: 1px solid #dbe5f0;
 }
 
-/* Imágenes de evidencias */
-.evidencia img {
+.actividad-evidencia img {
     width: 100%;
-    max-width: 900px;
+    max-width: 850px;
     height: auto;
     display: block;
-    margin: 20px auto;
-    border-radius: 5px;
+    margin: 18px auto;
+    border-radius: 7px;
     border: 1px solid #ddd;
 }
 
+.integrante h4 {
+    border-top: 1px solid #dbe5f0;
+    padding-top: 14px;
+    margin-top: 20px;
+}
 
-/* Texto de Inicio */
+footer {
+    background-color: #15283f;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 35px;
+}
 
-#Inicio p {
-    font-size: 17px;
-    line-height: 1.8;
-    color: #444444;
+footer p {
+    text-align: center;
+    margin: 0;
+}
+
+@media (max-width: 800px) {
+    main {
+        width: 94%;
+        margin: 22px auto;
+    }
+
+    .inicio-seccion,
+    .contenido-con-imagen {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .inicio-seccion img,
+    .imagen-contenido {
+        width: 100%;
+        max-width: 100%;
+        max-height: 320px;
+        margin: 0 auto;
+    }
+
+    .tarjetas-grid,
+    .conceptos-grid {
+        grid-template-columns: 1fr;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    nav {
+        position: static;
+    }
+}
+
+@media (max-width: 520px) {
+    header {
+        padding: 35px 15px;
+    }
+
+    header h1 {
+        font-size: 26px;
+    }
+
+    header p {
+        font-size: 15px;
+    }
+
+    section {
+        padding: 20px;
+        margin-bottom: 22px;
+    }
+
+    section h2 {
+        font-size: 23px;
+    }
+
+    nav {
+        gap: 5px;
+        padding: 10px;
+    }
+
+    nav a {
+        font-size: 14px;
+        padding: 8px 9px;
+    }
+
+    .tematica,
+    .tarjeta,
+    .concepto-no-verbal,
+    .reto-integrante,
+    .integrante,
+    .evidencia {
+        padding: 17px;
+    }
 }
